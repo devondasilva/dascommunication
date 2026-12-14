@@ -68,7 +68,7 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
         </div>
         <div className="absolute inset-0 bg-gradient-to-t from-nuit via-nuit/70 to-nuit/10" />
         <div className="absolute inset-x-0 bottom-0 p-12">
-          <p className="font-titre text-5xl leading-[0.95] font-semibold tracking-tight text-white">
+          <p className="font-titre text-5xl leading-[1.02] font-semibold tracking-tight text-white">
             {tr("Vos projets,", "Your projects,")}
             <br />
             {tr("au même endroit.", "all in one place.")}

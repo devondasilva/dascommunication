@@ -8,7 +8,7 @@ Site, portfolio, espace client et dashboard de **DAS Communication** : marketing
 
 | Livré | Détail |
 | --- | --- |
-| **Nouveau design** | Typographie Bricolage Grotesque + Instrument Sans, indigo et teal du logo, mur d'affiches animé en ouverture, réalisations en mosaïque |
+| **Nouveau design** | Typographie DM Serif Text (titres) + Raleway (texte), indigo et teal du logo, mur d'affiches animé en ouverture, réalisations en mosaïque |
 | **Services qui donnent envie de cliquer** | Cartes rectangulaires aux angles discrets, prix en grand, livrables, délai, badge « Le plus demandé » calculé sur les vraies commandes, boutons « Commander » et « Détails » ; bannière d'appel au devis |
 | **Base PostgreSQL** | Drizzle ORM, migrations versionnées. Sans configuration : PostgreSQL embarqué (PGlite) en mode démo |
 | **Connexion Google** | Pour les clients (Auth.js v5). Le compte est créé à la première connexion |

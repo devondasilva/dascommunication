@@ -57,7 +57,7 @@ export default async function Accueil() {
       <section className="relative overflow-hidden">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 pt-12 pb-20 sm:px-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-16 lg:pt-16 lg:pb-28">
           <div className="flex flex-col justify-center">
-            <h1 className="text-[clamp(3rem,7.2vw,6.75rem)] leading-[0.9] font-semibold tracking-[-0.045em] text-encre">
+            <h1 className="text-[clamp(3rem,6.6vw,6.25rem)] leading-[1.02] font-semibold tracking-[-0.015em] text-encre">
               {tr("Des marques qu'on remarque. Des événements dont on parle.", "Brands people notice. Events people talk about.")}
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-encre-douce md:text-xl">

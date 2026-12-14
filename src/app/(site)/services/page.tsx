@@ -36,7 +36,7 @@ export default async function PageServices({ searchParams }: PageProps<"/service
 
       <div className="mt-20 flex flex-wrap items-end justify-between gap-6">
         <div>
-          <h1 className="text-[clamp(2.75rem,6vw,5rem)] leading-[0.95] font-semibold tracking-[-0.04em] text-encre">
+          <h1 className="text-[clamp(2.75rem,6vw,5rem)] leading-[1.02] font-semibold tracking-[-0.015em] text-encre">
             {tr("Services et tarifs", "Services and pricing")}
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-encre-douce">

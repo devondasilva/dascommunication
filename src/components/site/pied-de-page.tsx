@@ -81,7 +81,7 @@ export async function PiedDePage() {
 
         <p
           aria-hidden
-          className="mt-20 font-titre text-[clamp(3.5rem,13vw,11rem)] leading-none font-bold tracking-[-0.04em] text-white/[0.07] select-none"
+          className="mt-20 font-titre text-[clamp(3.5rem,13vw,11rem)] leading-none font-bold tracking-[-0.02em] text-white/[0.07] select-none"
         >
           {tr(SITE.slogan, "Always more creative")}
         </p>

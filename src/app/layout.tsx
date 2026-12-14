@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/bricolage-grotesque/opsz.css";
-import "@fontsource-variable/instrument-sans/wdth.css";
+import "@fontsource/dm-serif-text/400.css";
+import "@fontsource/dm-serif-text/400-italic.css";
+import "@fontsource-variable/raleway/wght.css";
 import { BandeauDemo } from "@/components/bandeau-demo";
 import { FournisseurI18n } from "@/i18n/client";
 import { deviseRequete, langueRequete } from "@/i18n/serveur";
